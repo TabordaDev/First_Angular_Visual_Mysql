@@ -1,0 +1,18 @@
+<input type="" placeholder="Nombre" [(ngModel)]="nuevaPersona.nombre"><br>
+<input type="" placeholder="Apellido" [(ngModel)]="nuevaPersona.apellido"><br>
+<input type="" placeholder="Email" [(ngModel)]="nuevaPersona.email"><br>
+<input type="" placeholder="Teléfono" [(ngModel)]="nuevaPersona.telefono"><br>
+
+<input type="submit" (click)="agregarPersona()">
+<h1>Lista de Personas</h1>
+ 
+<ul *ngIf="personas.length > 0; else sinDatos">
+  <li *ngFor="let persona of personas">
+    <h3>{{persona.nombre}} {{persona.apellido}}</h3>
+    <p>{{persona.email}}</p>
+  </li>
+</ul>
+--
+<ng-template #sinDatos>
+  <p>No hay datos para mostrar!!!</p>
+</ng-template>

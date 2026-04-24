@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "nombre": "Juan",
+        "apellido": "Perez",
+        "email": "juan.perez@gmail.com",
+        "telefono": "1234567890"
+    },{
+        "id": 2,
+        "nombre": "Alejandra",
+        "apellido": "Perez",
+        "email": "alejandra.perez@gmail.com"
+    },{
+        "id": 3,
+        "nombre": "Mateo",
+        "apellido": "Perez",
+        "email": "mateo.perez@gmail.com",
+        "telefono": "1234345678"
+    },{
+        "id": 4,
+        "nombre": "Johana",
+        "apellido": "Moreno",
+        "email": "johana.moreno@gmail.com",
+        "telefono": "3122212211"
+    },{
+        "id": 5,
+        "nombre": "Alex",
+        "apellido": "Gamez",
+        "email": "alex.gamez@gmail.com",
+        "telefono": "3554611255"
+    },{
+        "id": 6,
+        "nombre": "Sebastian",
+        "apellido": "Vallejo",
+        "email": "sebastian.vallejo@gmail.com"
+    },{
+        "id": 7,
+        "nombre": "Sergio",
+        "apellido": "Pasuy",
+        "email": "sergio.pasuy@gmail.com",
+        "telefono": "3164455655"
+    },{
+        "id": 8,
+        "nombre": "Harrison",
+        "apellido": "Perez",
+        "email": "harrison.perez@gmail.com",
+        "telefono": "1267567890"
+    },{
+        "id": 9,
+        "nombre": "Pedro",
+        "apellido": "Perez",
+        "email": "pedro.perez@gmail.com"
+    },{
+        "id": 10,
+        "nombre": "Juan",
+        "apellido": "Mosquera",
+        "email": "juan.mosquera@gmail.com"
+    }
+]
